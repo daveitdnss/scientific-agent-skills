@@ -325,7 +325,7 @@ def inspect_pdf(path: Path) -> dict[str, Any]:
     except ImportError as exc:
         raise CliError(
             "pypdf is required for PDF metadata; "
-            "run with --with 'pypdf==6.14.2'"
+            "run with --with 'pypdf==7.4.2'"
         ) from exc
     try:
         reader = PdfReader(path, strict=False)

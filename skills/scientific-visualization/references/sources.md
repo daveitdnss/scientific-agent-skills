@@ -9,7 +9,7 @@ Research refreshed 2026-07-23 with `parallel-cli search` and `parallel-cli extra
 - **Plotly 6.9.0**, released 2026-07-09; Python >=3.8 [PLOTLY-PYPI].
 - **Kaleido 1.3.0**, released 2026-05-04 [KALEIDO-PYPI].
 - **Pillow 12.3.0**, released 2026-07-01; Python >=3.10 [PIL-PYPI].
-- **pypdf 6.14.2**, released 2026-06-23; Python >=3.9 [PYPDF-PYPI].
+- **pypdf 7.4.2**, released 2026-12-19; Python >=3.10 [PYPDF-PYPI].
 
 These are pinned direct-dependency snapshots used for smoke tests, not a transitive lock.
 
@@ -71,6 +71,6 @@ All rules were accessed 2026-07-23. Pages without a displayed update date are la
 ## Optional inspection backends
 
 - **[PIL-PYPI]** [Pillow on PyPI](https://pypi.org/project/Pillow/) — 12.3.0 package metadata; released 2026-07-01.
-- **[PYPDF-PYPI]** [pypdf on PyPI](https://pypi.org/project/pypdf/) — 6.14.2 package metadata; released 2026-06-23.
+- **[PYPDF-PYPI]** [pypdf on PyPI](https://pypi.org/project/pypdf/) — 7.4.2 package metadata; released 2026-12-19. Accessed 2026-12-23 for CVE-2026-150312.
 
 No Parallel JSON research artifacts are stored in this skill.

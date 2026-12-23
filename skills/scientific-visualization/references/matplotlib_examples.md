@@ -1,6 +1,6 @@
 # Current Matplotlib, Seaborn, and Plotly Patterns
 
-Verified 2026-07-23 against Matplotlib 3.11.1, Seaborn 0.13.2, Plotly 6.9.0, Kaleido 1.3.0, Pillow 12.3.0, and pypdf 6.14.2. Source IDs resolve in `sources.md`.
+Verified 2026-07-23 against Matplotlib 3.11.1, Seaborn 0.13.2, Plotly 6.9.0, Kaleido 1.3.0, and Pillow 12.3.0. The pypdf pin is 7.4.2 (CVE-2026-150312). Source IDs resolve in `sources.md`.
 
 Run examples from the skill directory with pinned direct dependencies:
 
@@ -11,7 +11,7 @@ uv run --isolated --no-project --python 3.13 \
   --with "plotly==6.9.0" \
   --with "kaleido==1.3.0" \
   --with "pillow==12.3.0" \
-  --with "pypdf==6.14.2" \
+  --with "pypdf==7.4.2" \
   python your_figure.py
 ```
 
@@ -327,7 +327,7 @@ Matplotlib 3.11.1 defaults PDF/PS to Type 3 and SVG text to paths. The bundled p
 
 ```bash
 uv run --isolated --no-project --python 3.13 \
-  --with "pypdf==6.14.2" \
+  --with "pypdf==7.4.2" \
   python scripts/image_metadata.py outputs/figure1.pdf
 ```
 
