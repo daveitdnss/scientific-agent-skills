@@ -5,7 +5,7 @@ license: MIT
 compatibility: Requires Python 3.11+ and uv for pinned examples. Bundled CLIs are network-free and load Matplotlib, Pillow, or pypdf only when needed. Plotly static export with Kaleido v1 requires a compatible Chrome/Chromium installation.
 allowed-tools: Read Write Edit Bash Glob Grep
 metadata:
-  version: "1.1"
+  version: "1.2"
   skill-author: K-Dense Inc.
 ---
 
@@ -175,7 +175,7 @@ Use an opaque explicit background unless transparency is required; blending agai
 
 ## Pinned snapshot
 
-The examples and smoke tests use direct package pins current on 2026-07-23:
+The examples and smoke tests use direct package pins current on 2026-07-23, except `pypdf==7.4.2` (CVE-2026-150312):
 
 ```bash
 uv run --isolated --no-project --python 3.13 \
@@ -184,7 +184,7 @@ uv run --isolated --no-project --python 3.13 \
   --with "plotly==6.9.0" \
   --with "kaleido==1.3.0" \
   --with "pillow==12.3.0" \
-  --with "pypdf==6.14.2" \
+  --with "pypdf==7.4.2" \
   python your_figure.py
 ```
 
